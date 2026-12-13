@@ -66,3 +66,4 @@ Yes. Switch between the timeline and compositing tabs on the same sequence, and 
 Autodesk Smoke is a trademark of Autodesk, Inc. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Autodesk. Feature names and shortcuts may differ by build.
 
 <!-- m:7d5305c2ba -->
+
